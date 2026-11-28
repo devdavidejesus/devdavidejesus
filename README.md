@@ -84,6 +84,9 @@ Listed on bitcoin.org's [Development page](https://bitcoin.org/en/development#mo
 **[Armory](https://github.com/goatpig/BitcoinArmory)** — Working with the maintainer on the 0.97 release, with fixes merged for the macOS build and GUI, memory safety and concurrency in the C++ code, and crash-safe wallet file compaction, plus bug reports, including in offline signing.<br>
 [All pull requests](https://github.com/goatpig/BitcoinArmory/pulls?q=is%3Apr+author%3Adevdavidejesus) · [All issues](https://github.com/goatpig/BitcoinArmory/issues?q=is%3Aissue+author%3Adevdavidejesus)
 
+**[bitcoinlib](https://github.com/1200wd/bitcoinlib)** — Fixes merged into the bitcoinlib Python library: correct BIP143 signature hashes for SIGHASH_NONE and SIGHASH_SINGLE, signing with every sighash type including ANYONECANPAY, and output scripts serialized byte for byte.<br>
+[Merged pull requests](https://github.com/1200wd/bitcoinlib/pulls?q=is%3Apr+author%3Adevdavidejesus+is%3Amerged)
+
 **[CPython](https://github.com/python/cpython)** — Fixes merged into Python itself: a thread-safety guard restored in the vendored mimalloc allocator (C), a race fixed in the multiprocessing tests, and corrected macOS build and installer documentation.<br>
 [Merged pull requests](https://github.com/python/cpython/pulls?q=is%3Apr+author%3Adevdavidejesus+is%3Amerged) · [All issues](https://github.com/python/cpython/issues?q=is%3Aissue+author%3Adevdavidejesus)
 
