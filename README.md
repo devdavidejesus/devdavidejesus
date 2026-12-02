@@ -77,7 +77,7 @@ Listed on bitcoin.org's [Development page](https://bitcoin.org/en/development#mo
 
 ### Open-source contributions
 
-**[bitcoin.org](https://github.com/bitcoin-dot-org/Bitcoin.org)** — Collaborator with merge access helping maintain bitcoin.org, the Bitcoin reference website online since 2008 — auditing wallet and exchange listings, building new pages such as transaction fees and the halving, modernizing core content, and keeping the translations in sync with the English source, each change verified against primary sources.<br>
+**[bitcoin.org](https://github.com/bitcoin-dot-org/Bitcoin.org)** — Collaborator with merge access helping maintain bitcoin.org, the Bitcoin reference website online since 2008 — auditing wallet and exchange listings, building new pages such as transaction fees and the halving, modernizing core content, correcting the Portuguese translations of the whitepaper, and keeping the site's translations in sync with the English source, each change verified against primary sources.<br>
 [All pull requests](https://github.com/bitcoin-dot-org/Bitcoin.org/pulls?q=is%3Apr+author%3Adevdavidejesus) · [All issues](https://github.com/bitcoin-dot-org/Bitcoin.org/issues?q=is%3Aissue+author%3Adevdavidejesus)
 
 **[Armory](https://github.com/goatpig/BitcoinArmory)** — Working with the maintainer on the 0.97 release, with fixes merged into the release branch across the C++ backend and the Python GUI: the macOS build and GUI, offline signing, PSBT handling and coin selection, memory safety and concurrency, hardening against malformed network data, and crash-safe wallet file compaction.<br>
