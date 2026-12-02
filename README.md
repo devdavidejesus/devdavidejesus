@@ -1,8 +1,10 @@
 <div align="center">
 
-# Hey, I'm Davi de Jesus 
+# Hey, I'm Davi de Jesus
 
-**Python Developer building open-source tools for the Bitcoin ecosystem.**
+**Python and C++ developer working on open-source Bitcoin software.**
+
+Open to remote work on Bitcoin software: full-time, part-time or contract.
 
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/devdavidejesus)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davidejesus)
@@ -41,7 +43,7 @@ pipx install btc-toolkit
 |---|---|
 | `btc-toolkit opreturn <txid>` | Decode OP_RETURN messages from any transaction |
 | `btc-toolkit inscription <txid>` | Ordinals inscription envelopes: content type, size, SHA-256, text |
-| `btc-toolkit tx <txid>` | Transaction details: status, fees, size, RBF, and every input and output |
+| `btc-toolkit tx <txid>` | Transaction details: status, fees, size, RBF, and each input and output with `--inputs` / `--outputs` |
 | `btc-toolkit address <address>` | Aggregated overview: type, balance, lifetime totals |
 | `btc-toolkit balance <address>` | Confirmed + unconfirmed balance of any address |
 | `btc-toolkit utxo <address>` | Unspent outputs of any address |
@@ -75,26 +77,29 @@ Listed on bitcoin.org's [Development page](https://bitcoin.org/en/development#mo
 
 ### Open-source contributions
 
-**[bitcoin.org](https://github.com/bitcoin-dot-org/Bitcoin.org)** — Collaborator with merge access helping maintain bitcoin.org, the Bitcoin reference website online since 2008 — auditing wallet and exchange listings, modernizing core content, and correcting whitepaper translations, each change verified against primary sources.<br>
+**[bitcoin.org](https://github.com/bitcoin-dot-org/Bitcoin.org)** — Collaborator with merge access helping maintain bitcoin.org, the Bitcoin reference website online since 2008 — auditing wallet and exchange listings, building new pages such as transaction fees and the halving, modernizing core content, and keeping the translations in sync with the English source, each change verified against primary sources.<br>
 [All pull requests](https://github.com/bitcoin-dot-org/Bitcoin.org/pulls?q=is%3Apr+author%3Adevdavidejesus) · [All issues](https://github.com/bitcoin-dot-org/Bitcoin.org/issues?q=is%3Aissue+author%3Adevdavidejesus)
 
-**[Electrum](https://github.com/spesmilo/electrum)** — Fixes and new features merged into the Electrum wallet, including a `dscancel` command, clear errors for malformed CLI arguments, tests for CLI commands, and crash fixes in the Android (QML) app.<br>
-[Merged pull requests](https://github.com/spesmilo/electrum/pulls?q=is%3Apr+author%3Adevdavidejesus+is%3Amerged)
-
-**[Armory](https://github.com/goatpig/BitcoinArmory)** — Working with the maintainer on the 0.97 release, with fixes merged for the macOS build and GUI, memory safety and concurrency in the C++ code, and crash-safe wallet file compaction, plus bug reports, including in offline signing.<br>
+**[Armory](https://github.com/goatpig/BitcoinArmory)** — Working with the maintainer on the 0.97 release, with fixes merged into the release branch across the C++ backend and the Python GUI: the macOS build and GUI, offline signing, PSBT handling and coin selection, memory safety and concurrency, hardening against malformed network data, and crash-safe wallet file compaction.<br>
 [All pull requests](https://github.com/goatpig/BitcoinArmory/pulls?q=is%3Apr+author%3Adevdavidejesus) · [All issues](https://github.com/goatpig/BitcoinArmory/issues?q=is%3Aissue+author%3Adevdavidejesus)
 
-**[bitcoinlib](https://github.com/1200wd/bitcoinlib)** — Fixes merged into the bitcoinlib Python library: correct BIP143 signature hashes for SIGHASH_NONE and SIGHASH_SINGLE, signing with every sighash type including ANYONECANPAY, and output scripts serialized byte for byte.<br>
+**[Electrum](https://github.com/spesmilo/electrum)** — Fixes and a new command merged into the Electrum wallet, including `dscancel`, clear errors for malformed CLI arguments and for files that aren't wallets, tests for CLI commands, and crash fixes in the Android (QML) app.<br>
+[Merged pull requests](https://github.com/spesmilo/electrum/pulls?q=is%3Apr+author%3Adevdavidejesus+is%3Amerged)
+
+**[bitcoinlib](https://github.com/1200wd/bitcoinlib)** — Fixes merged into the bitcoinlib Python library: correct BIP143 signature hashes for SIGHASH_NONE and SIGHASH_SINGLE, signing with every sighash type including ANYONECANPAY, output scripts serialized byte for byte, and stricter validation of WIF and extended keys.<br>
 [Merged pull requests](https://github.com/1200wd/bitcoinlib/pulls?q=is%3Apr+author%3Adevdavidejesus+is%3Amerged)
 
-**[CPython](https://github.com/python/cpython)** — Fixes merged into Python itself: a thread-safety guard restored in the vendored mimalloc allocator (C), a race fixed in the multiprocessing tests, and corrected macOS build and installer documentation.<br>
+**[CPython](https://github.com/python/cpython)** — Fixes merged into Python itself: a guard restored in the vendored mimalloc allocator (C) that fixes a crash in the free-threaded build, a race fixed in the multiprocessing tests, and corrected macOS build and installer documentation.<br>
 [Merged pull requests](https://github.com/python/cpython/pulls?q=is%3Apr+author%3Adevdavidejesus+is%3Amerged) · [All issues](https://github.com/python/cpython/issues?q=is%3Aissue+author%3Adevdavidejesus)
+
+**[bitcoincore.org](https://github.com/bitcoin-core/bitcoincore.org)** — Started the Brazilian Portuguese (pt_BR) translation of the Bitcoin Core website.<br>
+[All pull requests](https://github.com/bitcoin-core/bitcoincore.org/pulls?q=is%3Apr+author%3Adevdavidejesus)
 
 <br>
 
 ### Writing
 
-**[49 Messages to a Thief](https://dev.to/devdavidejesus/49-messages-to-a-thief-what-people-wrote-to-the-coldcard-hackers-bitcoin-wallet-l1n)** — the Coldcard hacker's wallet holds 562 BTC and has received 49 on-chain messages, from pleas to a 2,857-byte essay. Every quote checked against the chain with btc-toolkit, with the script to reproduce it.
+**[49 Messages to a Thief](https://dev.to/devdavidejesus/49-messages-to-a-thief-what-people-wrote-to-the-coldcard-hackers-bitcoin-wallet-l1n)** — as of October 2026, the Coldcard hacker's wallet held 562 BTC and had received 49 on-chain messages, from pleas to a 2,857-byte essay. Every quote checked against the chain with btc-toolkit, with the script to reproduce it.
 
 **[I Read a $320M Ransom Negotiation From My Terminal](https://dev.to/devdavidejesus/i-read-a-320m-ransom-negotiation-from-my-terminal-1159)** — the Liquid Network drain was negotiated on-chain via OP_RETURN. Every message decoded with btc-toolkit, every transaction ID included, so you can verify each word yourself.
 
@@ -104,13 +109,13 @@ Listed on bitcoin.org's [Development page](https://bitcoin.org/en/development#mo
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
 ![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=flat-square&logo=jekyll&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
