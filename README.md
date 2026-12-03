@@ -29,7 +29,7 @@ Open to remote work on Bitcoin software: full-time, part-time or contract.
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/devdavidejesus/btc-toolkit/badge)](https://scorecard.dev/viewer/?uri=github.com/devdavidejesus/btc-toolkit)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/14966/badge)](https://www.bestpractices.dev/projects/14966)
 
-**Read and verify Bitcoin from your terminal.** Zero dependencies (Python standard library only), no Bitcoin Core required. It reads the chain through the Mempool.space public API, or your own Mempool instance via `--api-url`, and checks what it can by computation: address checksums offline, and a transaction against its block's Merkle proof and proof of work. Scriptable end to end: stdin, batch files, JSON Lines.
+**Read and verify Bitcoin from your terminal.** Zero dependencies (Python standard library only), no Bitcoin Core required. It reads the chain through the Mempool.space public API, or your own Mempool instance via `--api-url`, and checks what it can by computation: address checksums offline, and a transaction against its block's Merkle proof and proof of work. An API answer that says it is about an address, block or transaction other than the one asked for, lacks a field the tool needs, or gives a fee that isn't the inputs minus the outputs (a coinbase pays none) is refused. Scriptable end to end: stdin, batch files, JSON Lines.
 
 ```bash
 pipx install btc-toolkit
@@ -58,7 +58,7 @@ pipx install btc-toolkit
 | `btc-toolkit decode <rawtx>` | Decode a raw transaction **offline** |
 | `btc-toolkit validate <address>` | Check an address **offline**: checksum, network, type, and nothing is sent |
 
-Python 3.11+ · 90% test coverage floor · fuzzed · CI on Linux, macOS and Windows · releases signed with Sigstore, with PEP 740 provenance · immutable GitHub releases
+Python 3.11+ · 90% test coverage floor · fuzzed · CI on Linux, macOS and Windows · releases built from signed tags and signed with Sigstore, with PEP 740 provenance and a wheel that rebuilds byte for byte · immutable GitHub releases
 
 ```text
 $ btc-toolkit validate 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa
@@ -71,7 +71,7 @@ $ btc-toolkit validate 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa
 
 Listed on bitcoin.org's [Development page](https://bitcoin.org/en/development#more), among the [developer tools](https://www.lopp.net/bitcoin-information/developer-tools.html) in Jameson Lopp's Bitcoin resources, and in [awesome-osint](https://github.com/jivoi/awesome-osint), [awesome-blockchain](https://github.com/yjjnls/awesome-blockchain/blob/master/BitCoin/awesome.md#utilities) and [awesome-bitcoin](https://github.com/igorbarinov/awesome-bitcoin#utilities).
 
-→ [github.com/devdavidejesus/btc-toolkit](https://github.com/devdavidejesus/btc-toolkit) · [pypi.org/project/btc-toolkit](https://pypi.org/project/btc-toolkit/)
+→ [github.com/devdavidejesus/btc-toolkit](https://github.com/devdavidejesus/btc-toolkit) · [pypi.org/project/btc-toolkit](https://pypi.org/project/btc-toolkit/) · [good first issues](https://github.com/devdavidejesus/btc-toolkit/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)
 
 <br>
 
