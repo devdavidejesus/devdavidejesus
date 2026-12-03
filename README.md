@@ -54,11 +54,11 @@ pipx install btc-toolkit
 
 | Command | What it does |
 |---|---|
-| `btc-toolkit verify <txid>` | Check a transaction is in a block **by computation**: its Merkle proof and the header's proof of work |
+| `btc-toolkit verify <txid>` | Check a transaction is in a block **by computation**: its txid from the raw transaction, its Merkle proof and the header's proof of work, rejecting 64-byte transactions and Merkle node pairs that are also a valid transaction (CVE-2017-12842) |
 | `btc-toolkit decode <rawtx>` | Decode a raw transaction **offline** |
 | `btc-toolkit validate <address>` | Check an address **offline**: checksum, network, type, and nothing is sent |
 
-Python 3.11+ · 90% test coverage floor · fuzzed · CI on Linux, macOS and Windows · releases built from signed tags and signed with Sigstore, with PEP 740 provenance and a wheel that rebuilds byte for byte · immutable GitHub releases
+Python 3.11+ · 90% test coverage floor · tests run fully offline · mypy --strict · CI on every supported Python version on Linux, plus macOS and Windows · Atheris-fuzzed parsers, on every pull request and weekly · releases built in CI from signed tags, published with PyPI Trusted Publishing (PEP 740 attestations) and signed with Sigstore, with a wheel that rebuilds byte for byte · immutable GitHub releases · CodeQL, OpenSSF Scorecard, hash-pinned CI dependencies and a threat model in SECURITY.md
 
 ```text
 $ btc-toolkit validate 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa
